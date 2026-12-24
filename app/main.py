@@ -2,7 +2,7 @@ import time
 from datetime import datetime  # DO NOT CHANGE THIS IMPORT
 
 
-def main():
+def main() -> None:
     while True:
         now = datetime.now()
         file_name = f"app-{now.strftime('%H_%M_%S')}.log"
